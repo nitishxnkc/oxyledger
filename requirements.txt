@@ -1,0 +1,2 @@
+# Enables Tab autocomplete and arrow-key selection in the terminal.
+prompt_toolkit>=3.0,<4.0
